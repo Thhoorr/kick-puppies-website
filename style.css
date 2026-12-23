@@ -17,7 +17,7 @@ header {
   align-items: center;
   margin: 0;
   padding: 0;
-  height: 40px;
+  height: 55px;
   background-color: black;
   position: sticky;
   top: 0;
@@ -105,4 +105,48 @@ header a ~ a {
   width: 14.6%;
   top: 40px;
   margin: 0;
+}
+
+#buy-my {
+  width: 100%;
+}
+
+#music {
+  width: 76.3%;
+}
+
+@media (max-width: 883px) {
+  #dvd-logo {
+    width: 30%;
+  }
+}
+
+@media (max-width: 590px) {
+  .iframeCont {
+  width: 100%;
+  }
+
+  .mainAlbumCover {
+    width: 70%;
+  }
+
+  header {
+    justify-content: space-between;
+  }
+
+  header a ~ a{
+    width: auto;
+  }
+}
+
+@media (max-width: 425px) {
+  #teto-neru-gif img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 361px) {
+  header {
+    height: 70px;
+  }
 }

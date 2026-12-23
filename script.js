@@ -1,7 +1,8 @@
 function dvdMove() {
   const dvd = document.getElementById("dvd-logo");
 
-  const XMAX = window.innerWidth - window.innerWidth * 0.146;
+  const XMAX = document.body.clientWidth - dvd.clientWidth;
+  console.log(document.body.clientWidth);
   const XMIN = 0;
   const YMAX = window.innerHeight - 215;
   const YMIN = 40;
